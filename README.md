@@ -89,7 +89,7 @@ I'm a passionate Front-end based Full-stack developer with a strong foundation i
 
 
 
-# :fire: Summary of profile
+# :fire: Profile Summary
 
 <p align="center"><img align="center" height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=emaduddin678&theme=algolia" alt="emaduddin678" /></p>
 <p align="center">
