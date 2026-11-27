@@ -1,24 +1,33 @@
 <h1 align="center">Hi 👋, I'm Emad Uddin Emad</h1>
-<h3 align="center">Full-Stack Developer (MERN · Next.js · TypeScript) · Product &amp; Solutions Engineer at Phonate Telecom · Dhaka, Bangladesh</h3>
+<h3 align="center">Full-Stack Developer (MERN · Next.js · TypeScript)<br/>Product &amp; Solutions Engineer at Phonate Telecom · Dhaka, Bangladesh</h3>
 <hr />
 
 <p align="center">
 <a href="https://portfolio-emaduddin.netlify.app/">Portfolio</a> ·
-<a href="https://linkedin.com/in/emad-uddin-60a497204">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/emaduddin-dev/">LinkedIn</a> ·
 <a href="mailto:emaduddin678@gmail.com">Email</a> ·
 <a href="https://leetcode.com/emaduddin678/">LeetCode</a>
 </p>
 
 ## 🚀 About Me
-I build web platforms end to end, from React and Next.js interfaces to Node.js and Express APIs backed by MongoDB. I work as a Product &amp; Solutions Engineer at **Phonate Telecom**, a UK business communications provider, where I help build and maintain web and cloud-telephony tooling. I hold a BSc in Computer Science and Engineering (National University, Bangladesh).
+I'm a full-stack developer with about two years of hands-on experience building production web platforms, from React and Next.js interfaces to Node.js and Express APIs backed by MongoDB, deployed on Linux servers with Docker and Nginx.
 
-I like turning messy business processes into clean, usable software: dashboards, multi-vendor e-commerce, admin panels and operations platforms.
+At **Phonate Telecom**, a UK business communications provider, my official title is Product &amp; Solutions Engineer, and my day-to-day work is full-stack software development. I build and maintain the web platforms and internal tools behind several of the company's brands.
 
-## 🔭 What I'm working on
+🎓 BSc in Computer Science and Engineering, Mohammadpur Central University (affiliated with National University, Bangladesh).
+
+## 🏢 Work at Phonate Telecom
+The code for this work is private. Here is what I build there:
+- **Company websites and customer portals:** full-stack MERN rebuilds and ongoing maintenance, including Topsim and other Phonate brand sites
+- **SimOps:** an internal SIM operations management platform, built from database to live server
+- **AgentVue:** a SIM channel and ordering platform for retailers and partners
+- **CRM and workflow automation:** Zoho CRM and Desk integrations through REST APIs
+- **Voice and AI projects:** Voice AI call-handling prototypes on top of cloud telephony
+
+## 🔭 Also building
 - 🛒 Multi-vendor e-commerce platform and storefronts (Next.js, TypeScript, Node.js, MongoDB)
 - 📚 An online learning platform with student site, admin panel and API
-- 🏢 Business and telecom web platforms at Phonate Telecom
-- 🤖 AI-assisted development workflows with **Claude** and **Claude Code**
+- 🤖 AI-assisted development with **Claude** and **Claude Code**
 
 ## 📌 Featured public projects
 - [footwearBD-EasyBuyShop](https://github.com/emaduddin678/footwearBD-EasyBuyShop): e-commerce site for shoe brands
@@ -30,14 +39,14 @@ I like turning messy business processes into clean, usable software: dashboards,
 ## 🛠 Tech Stack
 **Frontend:** JavaScript, TypeScript, React, Next.js, Redux, TanStack Query, Zustand, Tailwind CSS, HTML5, CSS3, Bootstrap
 
-**Backend:** Node.js, Express.js, MongoDB, REST APIs, JWT authentication
+**Backend:** Node.js, Express.js, MongoDB, REST APIs, JWT authentication, Zoho CRM and Desk APIs
 
-**DevOps:** Git, Docker, Nginx, Linux (Ubuntu) VPS deployment
+**DevOps:** Git, Docker, Docker Compose, Nginx, Ubuntu VPS deployment and hardening
 
-**AI &amp; Tools:** Claude, Claude Code, VS Code, Cursor, Figma, Postman
+**AI &amp; Tools:** Claude, Claude Code, Voice AI, VS Code, Cursor, Zed, Figma, Postman
 
 ## 💬 Ask me about
-React, Next.js, MERN architecture, e-commerce platforms, VPS deployment and AI-assisted development.
+React, Next.js, MERN architecture, e-commerce and operations platforms, CRM integrations, VPS deployment and AI-assisted development.
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=emaduddin678&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
